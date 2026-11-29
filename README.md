@@ -4,7 +4,9 @@ Taking drive-thru orders outside with the tablet was my favorite job when I work
 
 ## Demo
 
-<video src="https://github.com/user-attachments/assets/a933164b-462b-4bec-ae75-a9e198564b36" width="640" height="360" controls></video>
+[![Drive-thru AI demo: the agent greets the customer, takes an order for 10 chicken nuggets and large fries, and looks up the menu](demo_20s.gif)](demo_20s.mp4)
+
+*First 20 seconds of the demo. Click the GIF for the MP4 with audio, or watch the [full demo](demo.mp4).*
 
 ## Features
 
